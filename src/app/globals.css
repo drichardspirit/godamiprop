@@ -1,0 +1,11 @@
+@import "tailwindcss" source("../");
+
+@theme {
+  --font-sans: "Inter Variable", Arial, sans-serif;
+  --color-ink: #0b1930;
+  --color-brand: #0046c7;
+}
+
+body {
+  color: var(--color-ink);
+}
